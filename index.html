@@ -7,12 +7,32 @@
     rel="icon"
     href="/yurt-takip-web/icon.png"
   /><title>Yurt Takip Sistemi</title>
-  <script type="module" crossorigin src="/yurt-takip-web/assets/index-BOto-SBE.js"></script>
+  <script type="module" crossorigin src="/yurt-takip-web/assets/index-bCJJn9As.js"></script>
   <link rel="modulepreload" crossorigin href="/yurt-takip-web/assets/store-BxyVGa23.js">
-  <link rel="stylesheet" crossorigin href="/yurt-takip-web/assets/index-BeM0TPg0.css">
+  <link rel="stylesheet" crossorigin href="/yurt-takip-web/assets/index-rN73iCwt.css">
 
   <body>
-    <div id="app">Yükleniyor…</div>
+    <div id="app">
+      <section style="max-width:26rem;margin:15vh auto;padding:24px;font:16px/1.6 system-ui;color:#19355c;background:white;border-radius:16px">
+        <strong>Yurt Takip</strong>
+        <p id="loading">Yükleniyor…</p>
+        <div id="slow" hidden>
+          <p>Bağlantınızı kontrol edin. Mesajlaşma uygulamasındaysanız bağlantıyı doğrudan Safari veya Chrome’da açın.</p>
+          <a href="./" onclick="location.reload();return false">Tekrar dene</a>
+          · <a href="./destek.html">Destek</a>
+        </div>
+        <noscript>Giriş için tarayıcınızda JavaScript’i etkinleştirin.</noscript>
+      </section>
+    </div>
+    <script>
+      setTimeout(function () {
+        var slow = document.getElementById("slow");
+        if (slow) {
+          document.getElementById("loading").textContent = "Giriş ekranı henüz açılamadı.";
+          slow.hidden = false;
+        }
+      }, 10000);
+    </script>
     <dialog></dialog>
     <output role="status"></output>
   </body>
